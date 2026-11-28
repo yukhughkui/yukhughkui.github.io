@@ -237,6 +237,7 @@ button{font-family:inherit}
 .card[data-cat="mobile"]::before{background:linear-gradient(90deg,#2FD0B4,#7CE8D4)}
 .card[data-cat="reverse"]::before{background:linear-gradient(90deg,var(--orange),#FFC766)}
 .card[data-cat="games"]::before{background:linear-gradient(90deg,#3ED8B0,#A0F0DC)}
+.card[data-cat="tools"]::before{background:linear-gradient(90deg,#F0A64B,#FFD08A)}
 .card::after{
   content:"";position:absolute;right:-60px;top:-60px;width:170px;height:170px;border-radius:50%;
   background:radial-gradient(circle,rgba(58,169,232,.16),transparent 70%);pointer-events:none;
@@ -368,6 +369,17 @@ footer a:hover{color:var(--orange)}
     border-color:rgba(47,208,180,.45);
     background:linear-gradient(100deg,rgba(47,208,180,.10),rgba(255,255,255,.035));
   }
+  .wide-row-games{
+    border-color:rgba(62,216,176,.42);
+    background:linear-gradient(100deg,rgba(62,216,176,.11),rgba(255,255,255,.035));
+  }
+  .wide-row-games{flex-wrap:wrap;align-items:center}
+  .wide-row-games .summary{font-size:.8rem}
+  .wide-row-games .links{
+    flex:1 1 100%;border-top:1px solid rgba(255,255,255,.12);
+    padding-top:12px;margin-top:2px;gap:9px 18px;
+  }
+  .wide-row-games .links a{font-size:.76rem}
 }
 
 /* ---------- responsive ---------- */
@@ -438,9 +450,9 @@ footer a:hover{color:var(--orange)}
         <a class="btn" href="https://github.com/yukhughkui?tab=repositories" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
       </div>
       <div class="stats">
-        <div class="stat"><b>11</b><span>公开作品</span></div>
-        <div class="stat"><b>05</b><span>主要语言</span></div>
-        <div class="stat"><b>10</b><span>在线预览</span></div>
+        <div class="stat"><b>16</b><span>公开作品</span></div>
+        <div class="stat"><b>06</b><span>主要语言</span></div>
+        <div class="stat"><b>12</b><span>在线预览</span></div>
         <div class="stat"><b>01</b><span>原则：够用就好</span></div>
       </div>
     </div>
@@ -449,7 +461,7 @@ footer a:hover{color:var(--orange)}
 
   <div class="strip" aria-hidden="true">
     <div class="wrap strip-inner">
-      <i></i><strong>SELECTED WORK</strong><i></i><span>11 PROJECTS</span><i></i><span>10 LIVE DEMOS</span><i></i><span>LOCAL FIRST</span>
+      <i></i><strong>SELECTED WORK</strong><i></i><span>16 PROJECTS</span><i></i><span>12 LIVE DEMOS</span><i></i><span>LOCAL FIRST</span>
       <i></i><span>SINGLE FILE</span><i></i><span>NO SIGN-UP</span><i></i><span>OPEN IN BROWSER</span>
     </div>
   </div>
@@ -465,9 +477,10 @@ footer a:hover{color:var(--orange)}
       </div>
 
       <div class="filters reveal" role="group" aria-label="按类型筛选作品">
-        <button type="button" data-filter="all" class="active">全部 <span>11</span></button>
-        <button type="button" data-filter="web">网页工具 <span>3</span></button>
-        <button type="button" data-filter="vision">视觉与模型 <span>4</span></button>
+        <button type="button" data-filter="all" class="active">全部 <span>16</span></button>
+        <button type="button" data-filter="web">网页工具 <span>5</span></button>
+        <button type="button" data-filter="vision">视觉与模型 <span>5</span></button>
+        <button type="button" data-filter="tools">本地工具 <span>2</span></button>
         <button type="button" data-filter="mobile">移动端 <span>2</span></button>
         <button type="button" data-filter="reverse">逆向与汉化 <span>1</span></button>
         <button type="button" data-filter="games">网页游戏 <span>1</span></button>
@@ -509,8 +522,31 @@ footer a:hover{color:var(--orange)}
           </div>
         </article>
 
-        <article class="card reveal" data-cat="vision">
+        <article class="card reveal" data-cat="web">
           <div class="card-top"><span class="num">04</span><span class="lang">HTML</span></div>
+          <h3><a href="https://github.com/yukhughkui/crimson-loong-replica" target="_blank" rel="noopener">crimson-loong-replica · 鲲鹏</a></h3>
+          <p class="summary">复刻开源仓库 ChetasLua/crimson-loong：先逐字复刻并校验 SHA-256 一致确认差距，再用十二版迭代从零做出 90 秒单文件短片《鲲鹏》——渊、跃、化、飞。零外部素材，可交互跳帧，也导出成视频。</p>
+          <div class="tech"><span>HTML</span><span>Three.js</span><span>GLSL</span><span>单文件短片</span></div>
+          <div class="links">
+            <a href="https://github.com/yukhughkui/crimson-loong-replica" target="_blank" rel="noopener">源码 ↗</a>
+            <a class="live" href="https://yukhughkui.github.io/crimson-loong-replica/" target="_blank" rel="noopener">在线观看 ↗</a>
+            <a href="https://raw.githubusercontent.com/yukhughkui/crimson-loong-replica/main/video/kunpeng-film.mp4" target="_blank" rel="noopener">下载视频 ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="web">
+          <div class="card-top"><span class="num">05</span><span class="lang">HTML</span></div>
+          <h3><a href="https://github.com/yukhughkui/My-World" target="_blank" rel="noopener">My-World · 我的世界</a></h3>
+          <p class="summary">「像写作一样，为自己构建一个世界」的起点。第一个作品是「湖心亭看雪 · 立体细节版」，一个可在线打开的单文件立体场景。</p>
+          <div class="tech"><span>HTML</span><span>3D 场景</span><span>构建中</span></div>
+          <div class="links">
+            <a href="https://github.com/yukhughkui/My-World" target="_blank" rel="noopener">源码 ↗</a>
+            <a class="live" href="https://yukhughkui.github.io/My-World/%E5%B0%8F%E6%B5%8B%E8%AF%95.html" target="_blank" rel="noopener">在线预览 ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="vision">
+          <div class="card-top"><span class="num">06</span><span class="lang">HTML</span></div>
           <h3><a href="https://github.com/yukhughkui/rainy-night-convenience-corner" target="_blank" rel="noopener">rainy-night-convenience-corner</a></h3>
           <p class="summary">同一提示词下四个模型的生成对照：混元 3 / Hy4 / DeepSeek-V4-Pro / DeepSeek-V4.1-Flash。三渲二卡通渲染的雨夜便利店微缩 3D，可拖拽旋转缩放。</p>
           <div class="tech"><span>HTML</span><span>Three.js</span><span>WebGL</span><span>模型对照</span></div>
@@ -524,7 +560,7 @@ footer a:hover{color:var(--orange)}
         </article>
 
         <article class="card reveal" data-cat="vision">
-          <div class="card-top"><span class="num">05</span><span class="lang">Python</span></div>
+          <div class="card-top"><span class="num">07</span><span class="lang">Python</span></div>
           <h3><a href="https://github.com/yukhughkui/steel-defect-detection-cbam" target="_blank" rel="noopener">steel-defect-detection-cbam</a></h3>
           <p class="summary">NEU-DET 六类钢材表面缺陷识别：HOG+SVM / BaseCNN / CBAM-CNN 三级对比，附小样本实验与 Grad-CAM；网页版上传图片即可在浏览器本地识别。</p>
           <div class="tech"><span>Python</span><span>CBAM</span><span>Grad-CAM</span><span>浏览器推理</span></div>
@@ -535,7 +571,7 @@ footer a:hover{color:var(--orange)}
         </article>
 
         <article class="card reveal" data-cat="vision">
-          <div class="card-top"><span class="num">06</span><span class="lang">Python</span></div>
+          <div class="card-top"><span class="num">08</span><span class="lang">Python</span></div>
           <h3><a href="https://github.com/yukhughkui/mnist-pca-ensemble" target="_blank" rel="noopener">mnist-pca-ensemble</a></h3>
           <p class="summary">PCA 特征降维 + 五种分类器软投票集成的手写数字识别，准确率 98.27%；含浏览器画板在线演示、一键复现实验与课程论文。</p>
           <div class="tech"><span>Python</span><span>PCA</span><span>集成分类</span><span>98.27%</span></div>
@@ -546,7 +582,7 @@ footer a:hover{color:var(--orange)}
         </article>
 
         <article class="card reveal" data-cat="vision">
-          <div class="card-top"><span class="num">07</span><span class="lang">Python</span></div>
+          <div class="card-top"><span class="num">09</span><span class="lang">Python</span></div>
           <h3><a href="https://github.com/yukhughkui/mask-detection-yolov8" target="_blank" rel="noopener">mask-detection-yolov8</a></h3>
           <p class="summary">YOLOv8n 摄像头实时口罩检测：绿框 Mask OK、红框 NO Mask，mAP50 76.2%。网页版可摄像头实时检测或上传图片，模型在浏览器本地运行。</p>
           <div class="tech"><span>Python</span><span>YOLOv8n</span><span>实时检测</span><span>浏览器推理</span></div>
@@ -556,8 +592,38 @@ footer a:hover{color:var(--orange)}
           </div>
         </article>
 
+        <article class="card reveal" data-cat="vision">
+          <div class="card-top"><span class="num">10</span><span class="lang">PyTorch</span></div>
+          <h3><a href="https://github.com/yukhughkui/struggling-with-cat-dog-classification" target="_blank" rel="noopener">struggling-with-cat-dog-classification</a></h3>
+          <p class="summary">深度学习课程项目：自搭 CNN 对 ResNet18 迁移学习，四组对照实验覆盖数据增强、冻结与微调、分类头聚合；多种子复现报均值 ± 标准差，阶段 B 达 98.72% ± 0.18%。</p>
+          <div class="tech"><span>PyTorch</span><span>ResNet18</span><span>多种子验证</span><span>课程项目</span></div>
+          <div class="links">
+            <a href="https://github.com/yukhughkui/struggling-with-cat-dog-classification" target="_blank" rel="noopener">源码 ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="tools">
+          <div class="card-top"><span class="num">11</span><span class="lang">Python</span></div>
+          <h3><a href="https://github.com/yukhughkui/insta360-auto-archive" target="_blank" rel="noopener">insta360-auto-archive · 影石归档</a></h3>
+          <p class="summary">插上 TF 卡双击一次：只挑 MP4、调用本机 CodecFoundry 以 AV1 压缩、用 NTFS 硬链接零占用中转，交给百度网盘自动备份。README 完整记下三次被推翻的方案与心路。</p>
+          <div class="tech"><span>Python</span><span>AV1</span><span>硬链接</span><span>本地自动化</span></div>
+          <div class="links">
+            <a href="https://github.com/yukhughkui/insta360-auto-archive" target="_blank" rel="noopener">源码 ↗</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="tools">
+          <div class="card-top"><span class="num">12</span><span class="lang">JavaScript</span></div>
+          <h3><a href="https://github.com/yukhughkui/bilibili-video-ai-assistant" target="_blank" rel="noopener">bilibili-video-ai-assistant</a></h3>
+          <p class="summary">把适合文字表达的视频还原成可读文本：B 站 / YouTube 字幕总结、详细分段笔记、按时间点展开追问；无字幕时调用本地 Whisper 转写，音频不离开本机。Manifest V3 浏览器扩展。</p>
+          <div class="tech"><span>JavaScript</span><span>DeepSeek</span><span>Whisper</span><span>浏览器扩展</span></div>
+          <div class="links">
+            <a href="https://github.com/yukhughkui/bilibili-video-ai-assistant" target="_blank" rel="noopener">源码 ↗</a>
+          </div>
+        </article>
+
         <article class="card reveal" data-cat="mobile">
-          <div class="card-top"><span class="num">08</span><span class="lang">Kotlin</span></div>
+          <div class="card-top"><span class="num">13</span><span class="lang">Kotlin</span></div>
           <h3><a href="https://github.com/yukhughkui/tapcounter" target="_blank" rel="noopener">tapcounter · 手机之问</a></h3>
           <p class="summary">每天到底点了多少次手机？通过无障碍服务统计点击、滑动、碰屏次数的本地安卓应用，不联网、不上传；v2.0 起更名「手机之问」，含五套主题。</p>
           <div class="tech"><span>Kotlin</span><span>Android</span><span>无障碍服务</span><span>本地统计</span></div>
@@ -569,7 +635,7 @@ footer a:hover{color:var(--orange)}
         </article>
 
         <article class="card reveal" data-cat="mobile">
-          <div class="card-top"><span class="num">09</span><span class="lang">Java</span></div>
+          <div class="card-top"><span class="num">14</span><span class="lang">Java</span></div>
           <h3><a href="https://github.com/yukhughkui/guangyin-changhe" target="_blank" rel="noopener">guangyin-changhe · 光阴长河</a></h3>
           <p class="summary">已在此间，前路尚有。以写意河流记录走过的时光与按预期寿命推算的剩余岁月，含 2×2 / 4×2 桌面小组件；另有免安装网页版，数据只留本地。</p>
           <div class="tech"><span>Java</span><span>Android</span><span>桌面小组件</span><span>网页版</span></div>
@@ -581,7 +647,7 @@ footer a:hover{color:var(--orange)}
         </article>
 
         <article class="card reveal wide-row" data-cat="reverse">
-          <div class="card-top"><span class="num">10</span><span class="lang">Android</span></div>
+          <div class="card-top"><span class="num">15</span><span class="lang">Android</span></div>
           <h3><a href="https://github.com/yukhughkui/pumpkins-vs-monsters-chinese" target="_blank" rel="noopener">pumpkins-vs-monsters-chinese</a></h3>
           <p class="summary">南瓜大战僵尸 · AI 辅助逆向汉化。破解 .PGT 贴图封装，把 1017 张界面贴图逐张重绘成中文并重签名；另有调整数值的爽玩版，两个 APK 可直接下载。</p>
           <div class="tech"><span>安卓逆向</span><span>贴图重绘</span><span>重签名</span></div>
@@ -592,10 +658,10 @@ footer a:hover{color:var(--orange)}
           </div>
         </article>
 
-        <article class="card reveal wide-row wide-row-teal" data-cat="games">
-          <div class="card-top"><span class="num">11</span><span class="lang">HTML</span></div>
-          <h3><a href="https://github.com/yukhughkui/fable-games" target="_blank" rel="noopener">fable-games · 五款单文件网页游戏</a></h3>
-          <p class="summary">受 Fable 5.2 启发：画面由 Canvas / WebGL 逐像素生成，音乐与音效由 Web Audio 实时合成，零素材、零依赖。传灯、鹤渡、星弦、星槎、落款，五款各一种画种与玩法，点开即玩。</p>
+        <article class="card reveal wide-row wide-row-games" data-cat="games">
+          <div class="card-top"><span class="num">16</span><span class="lang">HTML</span></div>
+          <h3><a href="https://github.com/yukhughkui/fable-games" target="_blank" rel="noopener">fable-games · 七款单文件网页游戏</a></h3>
+          <p class="summary">受 Fable 5.2 启发：画面由 Canvas / WebGL 逐像素生成，音乐与音效由 Web Audio 实时合成，零素材、零依赖。七款各一种画种与玩法，点开即玩。</p>
           <div class="tech"><span>单文件</span><span>Canvas</span><span>Web Audio</span></div>
           <div class="links">
             <a href="https://github.com/yukhughkui/fable-games" target="_blank" rel="noopener">源码 ↗</a>
@@ -604,6 +670,8 @@ footer a:hover{color:var(--orange)}
             <a class="live" href="https://yukhughkui.github.io/fable-games/astral-chord/" target="_blank" rel="noopener">星弦 ↗</a>
             <a class="live" href="https://yukhughkui.github.io/fable-games/lumen-drift/" target="_blank" rel="noopener">星槎 ↗</a>
             <a class="live" href="https://yukhughkui.github.io/fable-games/luokuan/" target="_blank" rel="noopener">落款 ↗</a>
+            <a class="live" href="https://yukhughkui.github.io/fable-games/phase-drift/" target="_blank" rel="noopener">相位穿梭 ↗</a>
+            <a class="live" href="https://yukhughkui.github.io/fable-games/refraction-protocol/" target="_blank" rel="noopener">折光协议 ↗</a>
           </div>
         </article>
 
@@ -625,9 +693,10 @@ footer a:hover{color:var(--orange)}
           <p class="kicker"><span class="col-no">01</span> Languages</p>
           <ul>
             <li>Python <em>模型 / 实验</em></li>
-            <li>JavaScript <em>交互逻辑</em></li>
+            <li>JavaScript <em>交互 / 扩展</em></li>
             <li>HTML · CSS <em>单文件网页</em></li>
             <li>Kotlin · Java <em>Android</em></li>
+            <li>Jupyter <em>课程实验</em></li>
           </ul>
         </div>
         <div class="stack-col">
@@ -638,6 +707,7 @@ footer a:hover{color:var(--orange)}
             <li>Three.js · WebGL <em>3D 场景</em></li>
             <li>SPC 控制图 <em>统计可视化</em></li>
             <li>Web Audio <em>程序化配乐</em></li>
+            <li>Whisper · DeepSeek <em>转写与总结</em></li>
           </ul>
         </div>
         <div class="stack-col">
